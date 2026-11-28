@@ -152,6 +152,7 @@ List of awesome resources about CI/CD security included books, blogs, videos, to
 - [Argo CD Security Bug Opens Kubernetes Cloud Apps to Attackers](https://threatpost.com/argo-cd-security-bug-kubernetes-cloud-apps/178239/)
 - [Ransomware attacks on GitHub, Bitbucket, and GitLab – what you should know](https://gitprotect.io/blog/ransomware-attacks-on-github-bitbucket-and-gitlab-what-you-should-know/)
 - [Compromising CI/CD Pipelines with Leaked Credentials](https://blog.gitguardian.com/security-zines-2-compromising-ci-cd-pipelines/)
+- [1Password's backend was breached. The vaults were not.](https://www.grep.tips/articles/1password-backend-breach-vaults-safe)
 
 ## [Contributing](contributing.md)
 
