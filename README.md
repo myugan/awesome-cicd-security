@@ -131,6 +131,7 @@ List of awesome resources about CI/CD security included books, blogs, videos, to
 - [gh-hijack-runner](https://github.com/synacktiv/gh-hijack-runner) - A python script to create a fake GitHub runner and hijack pipeline jobs to leak CI/CD secrets.
 - [zizmor](https://github.com/zizmorcore/zizmor) - Static analysis for GitHub Actions.
 - [actionlint](https://github.com/rhysd/actionlint) - A static checker for GitHub Actions workflow files.
+- [shipvet](https://github.com/bradley0710/shipvet) - Zero-dependency CLI and GitHub Action (`bradley0710/shipvet@v1`) for pre-flight CI/CD security gating: detects GitHub Actions `${{ github.event.* }}` shell injection (`IAC-004`), unpinned `@main`/`@master` workflows (`AI-007`), hardcoded secrets, 7-ecosystem slopsquatted dependencies, IaC/K8s flaws, and GPL/AGPL copyleft risks.
 
 ## Playground
 
