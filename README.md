@@ -131,6 +131,7 @@ List of awesome resources about CI/CD security included books, blogs, videos, to
 - [gh-hijack-runner](https://github.com/synacktiv/gh-hijack-runner) - A python script to create a fake GitHub runner and hijack pipeline jobs to leak CI/CD secrets.
 - [zizmor](https://github.com/zizmorcore/zizmor) - Static analysis for GitHub Actions.
 - [actionlint](https://github.com/rhysd/actionlint) - A static checker for GitHub Actions workflow files.
+- [RunnerProof](https://github.com/oriancy/runnerproof) - Local-first, zero-egress GitHub Actions supply-chain auditor, CVE-2025-30066 IOC scanner, and 40-char SHA auto-pinner with deterministic Auto-Fix Diff and SARIF 2.1.0 output (32 rules, MIT CLI).
 
 ## Playground
 
