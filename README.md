@@ -119,6 +119,7 @@ List of awesome resources about CI/CD security included books, blogs, videos, to
 - [pwn_jenkins](https://github.com/gquere/pwn_jenkins)
 
 ## Tools
+- [PromptSentinel](https://github.com/uniqueopensource/PromptSentinel) - GitHub Action that flags signs of prompt injection in issue, pull request, and comment text before it reaches an agent.
 - [SmokedMeat](https://github.com/boostsecurityio/smokedmeat) - Like Metasploit, but for CI/CD pipelines.
 - [Gato](https://github.com/praetorian-inc/gato) - A tool that helps blue teamers and offensive security practitioners find weaknesses in GitHub organization's public and private repositories.
 - [poutine](https://github.com/boostsecurityio/poutine) - A security scanner that detects misconfigurations and vulnerabilities in the build pipelines of a repository.
