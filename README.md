@@ -131,6 +131,7 @@ List of awesome resources about CI/CD security included books, blogs, videos, to
 - [gh-hijack-runner](https://github.com/synacktiv/gh-hijack-runner) - A python script to create a fake GitHub runner and hijack pipeline jobs to leak CI/CD secrets.
 - [zizmor](https://github.com/zizmorcore/zizmor) - Static analysis for GitHub Actions.
 - [actionlint](https://github.com/rhysd/actionlint) - A static checker for GitHub Actions workflow files.
+- [WeightLock Go](https://github.com/redpeak-software/weightlock-go) - Zero-dependency Go static security and AI-SBOM scanner for CI/CD pipelines that detects PyTorch pickle RCE opcodes and tampered .safetensors/.gguf model weights without executing Python.
 
 ## Playground
 
