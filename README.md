@@ -131,6 +131,8 @@ List of awesome resources about CI/CD security included books, blogs, videos, to
 - [gh-hijack-runner](https://github.com/synacktiv/gh-hijack-runner) - A python script to create a fake GitHub runner and hijack pipeline jobs to leak CI/CD secrets.
 - [zizmor](https://github.com/zizmorcore/zizmor) - Static analysis for GitHub Actions.
 - [actionlint](https://github.com/rhysd/actionlint) - A static checker for GitHub Actions workflow files.
+- [VeriSBOM](https://github.com/karimdjermoun-svg/verisbom-cli) - MIT-licensed CLI and GitHub Action that checks repositories and CycloneDX/SPDX SBOMs against OSV, CISA KEV, and EU Cyber Resilience Act (CRA) readiness gates in CI.
+- [ScriptVouch](https://github.com/karimdjermoun-svg/scriptvouch-cli) - MIT-licensed CLI and GitHub Action that audits checkout and web pages in CI for PCI DSS 4.0.1 Requirement 6.4.3 Subresource Integrity (SRI) and 11.6.1 CSP header compliance.
 
 ## Playground
 
