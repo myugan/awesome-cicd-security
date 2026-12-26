@@ -131,6 +131,7 @@ List of awesome resources about CI/CD security included books, blogs, videos, to
 - [gh-hijack-runner](https://github.com/synacktiv/gh-hijack-runner) - A python script to create a fake GitHub runner and hijack pipeline jobs to leak CI/CD secrets.
 - [zizmor](https://github.com/zizmorcore/zizmor) - Static analysis for GitHub Actions.
 - [actionlint](https://github.com/rhysd/actionlint) - A static checker for GitHub Actions workflow files.
+- [Zero-Egress Compliance Gate](https://github.com/Liebreich-Software/zero-egress-compliance-gate) - MIT-licensed, zero-egress GitHub Action and pure Python 3 stdlib CLI that emits SARIF 2.1.0 alerts and Ed25519-signed audit receipts for PR security invariants and EU DORA/NIS2/AI Act checks.
 
 ## Playground
 
