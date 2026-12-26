@@ -131,6 +131,7 @@ List of awesome resources about CI/CD security included books, blogs, videos, to
 - [gh-hijack-runner](https://github.com/synacktiv/gh-hijack-runner) - A python script to create a fake GitHub runner and hijack pipeline jobs to leak CI/CD secrets.
 - [zizmor](https://github.com/zizmorcore/zizmor) - Static analysis for GitHub Actions.
 - [actionlint](https://github.com/rhysd/actionlint) - A static checker for GitHub Actions workflow files.
+- [PayPageGuard](https://github.com/Maffiay/paypage-guard-action) - Zero-dependency Node.js GitHub Action that statically enforces PCI-DSS v4.0.1 Req 6.4.3 and 11.6.1 payment-page script authorization inventories, SRI/CSP linting, and scheduled SHA-384 tamper checks in CI/CD pipelines.
 
 ## Playground
 
