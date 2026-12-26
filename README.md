@@ -131,6 +131,7 @@ List of awesome resources about CI/CD security included books, blogs, videos, to
 - [gh-hijack-runner](https://github.com/synacktiv/gh-hijack-runner) - A python script to create a fake GitHub runner and hijack pipeline jobs to leak CI/CD secrets.
 - [zizmor](https://github.com/zizmorcore/zizmor) - Static analysis for GitHub Actions.
 - [actionlint](https://github.com/rhysd/actionlint) - A static checker for GitHub Actions workflow files.
+- [qsg-verify-action](https://github.com/quorumsealgroup/qsg-verify-action) - Zero-dependency GitHub Action for offline SHA-256 verification of artifacts and SHA256SUMS.txt / CHECKSUMS.txt manifests in CI/CD.
 
 ## Playground
 
