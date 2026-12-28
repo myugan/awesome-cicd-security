@@ -131,6 +131,7 @@ List of awesome resources about CI/CD security included books, blogs, videos, to
 - [gh-hijack-runner](https://github.com/synacktiv/gh-hijack-runner) - A python script to create a fake GitHub runner and hijack pipeline jobs to leak CI/CD secrets.
 - [zizmor](https://github.com/zizmorcore/zizmor) - Static analysis for GitHub Actions.
 - [actionlint](https://github.com/rhysd/actionlint) - A static checker for GitHub Actions workflow files.
+- [OpenAPI Security CI Gate](https://github.com/NeuramanceHQ/openapi-security-ci-gate) - Zero-dependency OpenAPI 3.x and Swagger 2.0 OWASP API security linter and SARIF 2.1.0 GitHub Action backed by a 0-import Wasm64 formal kernel.
 
 ## Playground
 
