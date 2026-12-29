@@ -131,6 +131,7 @@ List of awesome resources about CI/CD security included books, blogs, videos, to
 - [gh-hijack-runner](https://github.com/synacktiv/gh-hijack-runner) - A python script to create a fake GitHub runner and hijack pipeline jobs to leak CI/CD secrets.
 - [zizmor](https://github.com/zizmorcore/zizmor) - Static analysis for GitHub Actions.
 - [actionlint](https://github.com/rhysd/actionlint) - A static checker for GitHub Actions workflow files.
+- [sbompack-action](https://github.com/sbompack/sbompack-action) - Zero-upload Node 24 GitHub Action that diffs PR lockfile and CycloneDX SBOM changes against OSV and CISA KEV advisories, flags SPDX copyleft licenses, and suppresses dev-only CVEs via OpenVEX.
 
 ## Playground
 
