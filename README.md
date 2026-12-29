@@ -131,6 +131,7 @@ List of awesome resources about CI/CD security included books, blogs, videos, to
 - [gh-hijack-runner](https://github.com/synacktiv/gh-hijack-runner) - A python script to create a fake GitHub runner and hijack pipeline jobs to leak CI/CD secrets.
 - [zizmor](https://github.com/zizmorcore/zizmor) - Static analysis for GitHub Actions.
 - [actionlint](https://github.com/rhysd/actionlint) - A static checker for GitHub Actions workflow files.
+- [Dependency Radar](https://github.com/phil-on1407/dependency-radar) - Local-first dependency vulnerability scanner (SCA): traces each vulnerable package back to the direct dependency that pins it, so you can verify the fix with a fresh scan. CLI, desktop app and editor extension; no account or API key required.
 
 ## Playground
 
