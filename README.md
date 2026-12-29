@@ -1,4 +1,5 @@
 # Awesome CI/CD Security [![Awesome](https://awesome.re/badge-flat2.svg)](https://awesome.re)
+- [BloodVessel](https://github.com/z99wE/BloodVessel) - Native container engine (Blood language): verifies OCI image artifacts by SHA-256 digest + size, content-addressed store, re-hash on read, verified rootfs assembly. 0.8 MB static binary, no daemon. MIT.
 
 List of awesome resources about CI/CD security included books, blogs, videos, tools and cases.
 
