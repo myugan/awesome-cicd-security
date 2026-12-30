@@ -131,6 +131,7 @@ List of awesome resources about CI/CD security included books, blogs, videos, to
 - [gh-hijack-runner](https://github.com/synacktiv/gh-hijack-runner) - A python script to create a fake GitHub runner and hijack pipeline jobs to leak CI/CD secrets.
 - [zizmor](https://github.com/zizmorcore/zizmor) - Static analysis for GitHub Actions.
 - [actionlint](https://github.com/rhysd/actionlint) - A static checker for GitHub Actions workflow files.
+- [Treecreeper](https://github.com/treecreeper-dev/check) - GitHub Action and CLI that fails a build when an agent skill, plugin or MCP server used by a repository has changed since it was approved in a committed lock file.
 
 ## Playground
 
