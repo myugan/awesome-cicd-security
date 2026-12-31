@@ -132,6 +132,7 @@ List of awesome resources about CI/CD security included books, blogs, videos, to
 - [zizmor](https://github.com/zizmorcore/zizmor) - Static analysis for GitHub Actions.
 - [actionlint](https://github.com/rhysd/actionlint) - A static checker for GitHub Actions workflow files.
 
+- [BloodSugar](https://github.com/z99wE/BloodSugar) - Release pipeline integrity for Blood programs: tag==version gate, npm provenance, checksums embedded in installers.
 ## Playground
 
 - [CI/CDon't](https://hackingthe.cloud/aws/capture_the_flag/cicdont)
