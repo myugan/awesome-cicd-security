@@ -131,6 +131,7 @@ List of awesome resources about CI/CD security included books, blogs, videos, to
 - [gh-hijack-runner](https://github.com/synacktiv/gh-hijack-runner) - A python script to create a fake GitHub runner and hijack pipeline jobs to leak CI/CD secrets.
 - [zizmor](https://github.com/zizmorcore/zizmor) - Static analysis for GitHub Actions.
 - [actionlint](https://github.com/rhysd/actionlint) - A static checker for GitHub Actions workflow files.
+- [RemMap CI audit](https://github.com/remmapai/remmap) - Offline, zero-dependency security auditor (`remmap ci`) for GitHub Actions, GitLab CI, and CircleCI workflows, with SARIF 2.1.0 output and a GitHub Action. Included in flagship RemMap, which provides security and optimization scanning for MCP servers and configs, agent skills, plugins, A2A cards, and LLM gateways, through a CLI, an MCP server, and CI. MIT.
 
 ## Playground
 
